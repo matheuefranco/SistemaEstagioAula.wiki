@@ -1,29 +1,76 @@
-## Estrutura da Wiki
+# 🧠 Projeto Página do Curso de Sistemas de Informação
 
-Navegue pelas seções abaixo para encontrar as informações desejadas:
+Bem-vindo ao Wiki do projeto **Página do Curso de Sistemas de Informação** do IFSULDEMINAS - Campus Machado!  
+Aqui você encontrará todas as informações sobre o planejamento, desenvolvimento e acompanhamento do projeto baseado na metodologia Scrum.
 
-* **[Product Backlog](link-para-o-backlog-se-houver)**: Detalhamento de todas as funcionalidades e requisitos do projeto (as "Issues" do nosso GitHub/Azure DevOps).
-    * Exemplo: Desenvolver as páginas vinculadas à seção Destaques do Curso, como "Jornada da Computação", "Computer Day", "Bolsas e Auxílios", "Projetos", "Laboratórios" e "Grupos de Estudo e Pesquisa".
+---
 
-* **[Sprints](link-para-as-sprints-se-houver)**: Planejamento e acompanhamento das nossas iterações de desenvolvimento ("Milestones" do GitHub/Azure DevOps).
-    * **Sprint 1:** Detalhes das tarefas em andamento.
+## 📌 Objetivo
 
-* **[Kanban Board](link-para-o-kanban-se-houver)**: Visualize o fluxo de trabalho e o status das tarefas em tempo real ("Projects" do GitHub/Azure DevOps).
+Desenvolver as páginas da seção **Destaques do Curso de Sistemas de Informação**, promovendo os principais eventos, ações, laboratórios e oportunidades oferecidas aos alunos.
 
-* **[Requisitos Funcionais e Não Funcionais](link-para-requisitos)**: Documentação detalhada dos comportamentos esperados do sistema e suas restrições.
+---
 
-* **[Design e Protótipos](link-para-design)**: Acesso aos mockups, wireframes e protótipos da interface da página.
+## 📂 Estrutura do Projeto
 
-* **[Documentação Técnica](link-para-docs-tecnicas)**: Informações sobre a arquitetura, tecnologias utilizadas, padrões de código, etc.
+As páginas a serem desenvolvidas no Sprint 1 incluem:
 
-* **[Equipe do Projeto](link-para-equipe)**: Membros da equipe e suas responsabilidades.
+- 📘 Jornada da Computação
+- 💻 Computer Day
+- 🎓 Bolsas e Auxílios
+- 🔬 Projetos
+- 🧪 Laboratórios
+- 📚 Grupos de Estudo e Pesquisa
 
-* **[Comunicação e Reuniões](link-para-comunicacao)**: Atas de reuniões, decisões importantes e canais de comunicação.
+---
 
-* **[Outros Recursos Úteis](link-para-outros-recursos)**: Links para ferramentas, bibliotecas ou informações adicionais.
+## 🧪 Metodologia
 
-## Como Contribuir
+Este projeto adota a metodologia **Scrum**, com uso das ferramentas do Azure DevOps para gerenciamento de tarefas.
 
-**Dúvidas ou sugestões?** Entre em contato com a equipe de desenvolvimento.
+### 👥 Papéis
+
+- **Product Owner:** Professor orientador
+- **Scrum Master:** Integrante responsável pelo acompanhamento e facilitação
+- **Time de Desenvolvimento:** Equipe de alunos do curso
+
+### 📅 Iteração Atual
+
+- **Sprint 1**: Foco no desenvolvimento da estrutura e conteúdo das páginas principais.
+
+---
+
+## ✅ Controle de Tarefas
+
+O controle de tarefas é feito com:
+
+- **Product Backlog**: Centralizado na aba de backlog do Azure DevOps.
+- **Tasks**: Cada item do backlog é dividido em tarefas específicas.
+- **Status**: As tarefas podem estar como `New`, `In Progress` ou `Done`.
+
+---
+
+## 📊 Relatórios e Progresso
+
+Acompanhe o progresso do Sprint através do **Board Kanban**.
+
+---
+
+## 🔗 Links Úteis
+
+- [Repositório do Projeto (caso GitHub)](https://github.com/seu-repositorio)
+- [Documentação Institucional do Curso de Sistemas de Informação](https://www.ifsuldeminas.edu.br/sistemas-de-informacao)
+
+---
+
+## ✍️ Contribuições
+
+Contribuições devem seguir o padrão definido na seção de [Boas Práticas de Contribuição](./Boas-Praticas).
+
+---
+
+## 📞 Contato
+
+Em caso de dúvidas, entre em contato com o Product Owner ou o Scrum Master.
 
 ---
